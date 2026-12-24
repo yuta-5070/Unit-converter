@@ -1,3 +1,4 @@
+#10進数を2進数に変換
 num = input("Enter a number: ")
 num = int(num)
 num_2 = ""
